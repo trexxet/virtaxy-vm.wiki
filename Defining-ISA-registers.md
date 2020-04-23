@@ -2,7 +2,7 @@
 * Registers may be in groups or groupless; a group is a bigger register containing sub-registers
 * Gropus are defined by letters, e.g. `a`, `b`, etc.
 * All groups are 64 bit length
-* Sub-registers are defined by patterns with bitmasks: `pattern (bitmask range)`. Pattern must include the `?` char, in which the group letter is be placed. For example, considering having three patterns `?x (0, 15)`, `?h (8, 15)`, `?l (0, 7)` and two groups `ab`. This would produce registers `ax`, `bx`, `ah`, `bh`, `al`, `bl`, where `al` refers to lower 8 bits of `ax` and `bh` refers to bitmask 0xFF00 of `bx`. Bitmask `(0, 63)` would define the full group register,
+* Sub-registers are defined by patterns with bitmasks: `pattern (bitmask range)`. Pattern must include the `?` char, in which the group letter is be placed. For example, consider having three patterns `?x (0, 15)`, `?h (8, 15)`, `?l (0, 7)` and two groups `ab`. This would produce registers `ax`, `bx`, `ah`, `bh`, `al`, `bl`, where `al` refers to lower 8 bits of `ax` and `bh` refers to bitmask 0xFF00 of `bx`. Bitmask `(0, 63)` would define the full group register,
 * Groupless registers may be public (visible to program) or private (visible only to machine)
 * Groupless registers should have the bitmask too
 * The following keywords (case-sensitive) are used: <br>
