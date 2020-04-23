@@ -34,7 +34,7 @@ ip (0, 63) - instruction pointer
 ```
 This would define x86-like GPR registers from RAX to RDX with the bits access as EAX, AX, AH, AL; system registers IP, BP, SP and private temporarily registers T0 and T1.
 
-You may define RISC-like register set without groups and patterns; however, special registers as MIPS `$zero` are not supported yet:
+You may define RISC-like register set without groups and patterns; however, special registers such as MIPS `$zero` are not supported yet:
 ```
 Public:
 bp (0, 63) - stack base pointer
