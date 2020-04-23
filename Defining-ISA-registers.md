@@ -32,7 +32,7 @@ t0 (0, 63) - temporary register 0
 t1 (0, 63) - temporary register 1
 ip (0, 63) - instruction pointer
 ```
-This would define x86-like GPR registers from RAX to RDX with the bits access as EAX, AX, AH, AL; system registers IP, BP, SP and private temporarily registers T0 and T1.
+This would define x86-like GPR from RAX to RDX with the bits access as EAX, AX, AH, AL; system registers IP, BP, SP and private temporarily registers T0 and T1.
 
 You may define RISC-like register set without groups and patterns; however, special registers such as MIPS `$zero` are not supported yet:
 ```
