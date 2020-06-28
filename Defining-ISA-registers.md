@@ -1,4 +1,4 @@
-* ISA registers are defined text file, which should be set as `set(REGISTERS_SRC, "your_register_file.txt")` in ISA `CMakeLists.txt`
+* ISA registers are defined in text file, which should be set as `set(REGISTERS_SRC, "your_register_file.txt")` in ISA `CMakeLists.txt`
 * Registers may be in groups or groupless; a group is a bigger register containing sub-registers
 * Groups are defined by letters, e.g. `a`, `b`, etc.
 * All groups are 64 bit length
