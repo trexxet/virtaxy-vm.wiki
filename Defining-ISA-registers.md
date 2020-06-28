@@ -12,6 +12,7 @@
 * Three groupless registers must be defined: `bp` - base stack pointer, `sp` - top stack pointer, `ip` - instruction pointer. They are available in ISA commands as `BP`, `SP` and `IP`.
 * For your convenience, you may define groupless registers `t0` and `t1` which would be accessible in ISA commands as `T0` and `T1`. They may be used as temporarily registers for some operations.
 * Register definitions may have commentaries - everything after bitmask is not parsed
+* **Don't forget to check the [example arch](https://github.com/trexxet/virtaxy-vm/blob/master/isa/virtaxy)**
 
 Example of `Registers.txt`:
 ```
