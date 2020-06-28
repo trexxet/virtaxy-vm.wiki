@@ -1,4 +1,4 @@
-* Architectures are defined in directories under [isa/](https://github.com/trexxet/virtaxy-vm/tree/master/isa) path. Directory should be named as same as your arch.
+* Architectures are defined in directories under [isa/](https://github.com/trexxet/virtaxy-vm/tree/master/isa) path. Directory should be named as same as your arch. Each arch is defined in separate directory - you can work with multiple architectures without any hazards.
 * Inside directory, there should be at least 3 files: [registers description](https://github.com/trexxet/virtaxy-vm/wiki/Defining-ISA-registers), [instruction description](https://github.com/trexxet/virtaxy-vm/wiki/Defining-ISA-instructions) and CMakeLists.txt with the following content:
 ```cmake
 cmake_minimum_required(VERSION 3.12)
