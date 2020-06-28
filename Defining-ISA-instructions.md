@@ -17,5 +17,5 @@
     WRITE_REG(IP, READ_REG(IP) + 4);
 ```
 * Inside the code, you can address the arguments by `arg` and index: `arg1` will refer to `reg1` or `num1`.
-* There are 3 registers with macro-ed index: `IP` (instruction pointer)`, `BP` (base stack pointer) and `SP` (top stack pointer)`. E.g., to tell machine to advance to the next command, do `WRITE_REG(IP, READ_REG(IP) + 4)`.
+* There are 3 registers with macro-ed index: `IP` (instruction pointer), `BP` (base stack pointer) and `SP` (top stack pointer). E.g., to tell machine to advance to the next command, do `WRITE_REG(IP, READ_REG(IP) + 4)`.
 * **Don't forget to check the [example arch](https://github.com/trexxet/virtaxy-vm/blob/master/isa/virtaxy)**
