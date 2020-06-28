@@ -5,8 +5,7 @@
 * `num` type contains a constant number.
 * After mnemonic & arguments definition you may leave a commentary beginning with `-`: <br>
 `3F: bg reg1, num2, reg3 - branch at reg3 if reg1 > num2`
-* The next lines till the new instruction definition or EOF are the C code executed by machine when this command is processed. For your convenience, you may use designated macro "language" [VLLM](https://github.com/trexxe* **Don't forget to check the [example arch](https://github.com/trexxet/virtaxy-vm/blob/master/isa/virtaxy)**
-t/virtaxy-vm/blob/master/machine/vllm.h) (Virtaxy Low-Level Macros), which gives you easy access to internal machine structure. Actually, instruction code is just inserted in machine code as-is, so you may try using some complex C constructions. A few examples: <br>
+* The next lines till the new instruction definition or EOF are the C code executed by machine when this command is processed. For your convenience, you may use designated macro "language" [VLLM](https://github.com/trexxet/virtaxy-vm/blob/master/machine/vllm.h) (Virtaxy Low-Level Macros), which gives you easy access to internal machine structure. Actually, instruction code is just inserted in machine code as-is, so you may try using some complex C constructions. A few examples: <br>
 ```
 3F: bg reg1, num2, reg3 - branch at reg3 if reg1 > num2
     IF (READ_REG(arg1) > arg2) WRITE_REG(IP, READ_REG(arg3));
